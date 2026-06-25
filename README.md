@@ -279,4 +279,4 @@ mvn test
 
 ---
 
-*Projeto desenvolvido para fins acadêmicos — UNINTER 2026/1*
+UNINTER 2026/1
