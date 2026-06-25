@@ -1,11 +1,11 @@
 -- ============================================================
 -- V2__seed_dados_iniciais.sql
 -- Dados iniciais para testes e demonstração do MVP
--- Senha padrão de todos os usuários: Senha@123
+-- Senha padrão de todos os usuários: password
 -- Hash BCrypt gerado com fator 10
 -- ============================================================
 
--- USUÁRIOS (senha: Senha@123)
+-- USUÁRIOS (senha: password)
 INSERT INTO usuarios (id, nome, email, senha_hash, perfil, consentimento_lgpd, criado_em) VALUES
                                                                                               ('00000000-0000-0000-0000-000000000001', 'Admin Sistema',  'admin@raizes.com',     '$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'ADMIN',     TRUE,  CURRENT_TIMESTAMP),
                                                                                               ('00000000-0000-0000-0000-000000000002', 'Gerente Recife', 'gerente@raizes.com',   '$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'GERENTE',   TRUE,  CURRENT_TIMESTAMP),

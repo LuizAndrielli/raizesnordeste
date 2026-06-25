@@ -123,7 +123,7 @@ A API usa **JWT Bearer Token**. Fluxo:
    Authorization: Bearer {accessToken}
    ```
 
-### Usuários do seed (senha padrão: `Senha@123`)
+### Usuários do seed (senha padrão: `password`)
 
 | E-mail | Perfil | Permissões principais |
 |---|---|---|

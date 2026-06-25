@@ -34,7 +34,7 @@
           "request": {
             "method": "POST",
             "header": [{ "key": "Content-Type", "value": "application/json" }],
-            "body": { "mode": "raw", "raw": "{\n  \"email\": \"cliente@raizes.com\",\n  \"senha\": \"Senha@123\"\n}" },
+            "body": { "mode": "raw", "raw": "{\n  \"email\": \"cliente@raizes.com\",\n  \"senha\": \"password\"\n}" },
             "url": { "raw": "{{base_url}}/auth/login", "host": ["{{base_url}}"], "path": ["auth","login"] }
           }
         },
@@ -50,7 +50,7 @@
           "request": {
             "method": "POST",
             "header": [{ "key": "Content-Type", "value": "application/json" }],
-            "body": { "mode": "raw", "raw": "{\n  \"email\": \"gerente@raizes.com\",\n  \"senha\": \"Senha@123\"\n}" },
+            "body": { "mode": "raw", "raw": "{\n  \"email\": \"gerente@raizes.com\",\n  \"senha\": \"password\"\n}" },
             "url": { "raw": "{{base_url}}/auth/login", "host": ["{{base_url}}"], "path": ["auth","login"] }
           }
         },
@@ -66,7 +66,7 @@
           "request": {
             "method": "POST",
             "header": [{ "key": "Content-Type", "value": "application/json" }],
-            "body": { "mode": "raw", "raw": "{\n  \"email\": \"cozinha@raizes.com\",\n  \"senha\": \"Senha@123\"\n}" },
+            "body": { "mode": "raw", "raw": "{\n  \"email\": \"cozinha@raizes.com\",\n  \"senha\": \"password\"\n}" },
             "url": { "raw": "{{base_url}}/auth/login", "host": ["{{base_url}}"], "path": ["auth","login"] }
           }
         },
@@ -99,7 +99,7 @@
           "request": {
             "method": "POST",
             "header": [{ "key": "Content-Type", "value": "application/json" }],
-            "body": { "mode": "raw", "raw": "{\n  \"nome\": \"Teste Duplicado\",\n  \"email\": \"cliente@raizes.com\",\n  \"senha\": \"Senha@123\",\n  \"perfil\": \"CLIENTE\",\n  \"consentimentoLgpd\": true\n}" },
+            "body": { "mode": "raw", "raw": "{\n  \"nome\": \"Teste Duplicado\",\n  \"email\": \"cliente@raizes.com\",\n  \"senha\": \"password\",\n  \"perfil\": \"CLIENTE\",\n  \"consentimentoLgpd\": true\n}" },
             "url": { "raw": "{{base_url}}/auth/cadastro", "host": ["{{base_url}}"], "path": ["auth","cadastro"] }
           }
         }
