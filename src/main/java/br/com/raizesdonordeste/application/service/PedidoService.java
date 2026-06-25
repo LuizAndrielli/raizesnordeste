@@ -24,15 +24,15 @@ import java.util.UUID;
 @Service
 public class PedidoService {
 
-    private final PedidoRepository           pedidoRepository;
-    private final ProdutoRepository          produtoRepository;
-    private final UnidadeRepository          unidadeRepository;
-    private final UsuarioRepository          usuarioRepository;
-    private final PagamentoRepository        pagamentoRepository;
-    private final EstoqueService             estoqueService;
-    private final FidelidadeService          fidelidadeService;
+    private final PedidoRepository pedidoRepository;
+    private final ProdutoRepository produtoRepository;
+    private final UnidadeRepository unidadeRepository;
+    private final UsuarioRepository usuarioRepository;
+    private final PagamentoRepository pagamentoRepository;
+    private final EstoqueService estoqueService;
+    private final FidelidadeService fidelidadeService;
     private final GatewayPagamentoMockClient gatewayMock;
-    private final AuditService               auditService;
+    private final AuditService auditService;
 
     public PedidoService(PedidoRepository pedidoRepository,
                          ProdutoRepository produtoRepository,
@@ -43,22 +43,25 @@ public class PedidoService {
                          FidelidadeService fidelidadeService,
                          GatewayPagamentoMockClient gatewayMock,
                          AuditService auditService) {
-        this.pedidoRepository  = pedidoRepository;
+        this.pedidoRepository = pedidoRepository;
         this.produtoRepository = produtoRepository;
         this.unidadeRepository = unidadeRepository;
         this.usuarioRepository = usuarioRepository;
         this.pagamentoRepository = pagamentoRepository;
-        this.estoqueService    = estoqueService;
+        this.estoqueService = estoqueService;
         this.fidelidadeService = fidelidadeService;
-        this.gatewayMock       = gatewayMock;
-        this.auditService      = auditService;
+        this.gatewayMock = gatewayMock;
+        this.auditService = auditService;
     }
 
-    public record ItemPedidoRequest(UUID produtoId, int quantidade) {}
+    public record ItemPedidoRequest(UUID produtoId, int quantidade) {
+    }
+
     public record CriarPedidoRequest(UUID unidadeId, UUID clienteId,
-                                      CanalPedido canalPedido,
-                                      List<ItemPedidoRequest> itens,
-                                      String formaPagamento) {}
+                                     CanalPedido canalPedido,
+                                     List<ItemPedidoRequest> itens,
+                                     String formaPagamento) {
+    }
 
     /**
      * Fluxo A completo:

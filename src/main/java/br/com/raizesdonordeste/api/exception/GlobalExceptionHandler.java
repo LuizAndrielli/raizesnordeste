@@ -14,10 +14,6 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Map;
 
-/**
- * Tratamento global e padronizado de exceções da API.
- * Todas as respostas de erro seguem o mesmo formato JSON (RNF padrão de erro).
- */
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 

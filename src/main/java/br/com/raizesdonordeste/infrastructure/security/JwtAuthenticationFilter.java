@@ -34,7 +34,7 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
         String token = extrairToken(request);
 
         if (StringUtils.hasText(token) && jwtTokenProvider.tokenValido(token)) {
-            String email  = jwtTokenProvider.extrairEmail(token);
+            String email = jwtTokenProvider.extrairEmail(token);
             String perfil = jwtTokenProvider.extrairPerfil(token);
 
             var auth = new UsernamePasswordAuthenticationToken(
